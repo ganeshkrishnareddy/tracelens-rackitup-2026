@@ -8,7 +8,7 @@ Updated: 13 December 2026
 | --- | --- | --- | --- |
 | 1 | Public live application URL | **Not ready** | App verified locally. Dockerfile, Render blueprint and smoke test are ready. A container host with a persistent disk or Postgres is required. |
 | 2 | Public GitHub repository | **Not ready** | Repository is not initialised or pushed. No GitHub credentials were available in this session. |
-| 3 | Demo video, maximum 3 minutes | **Pending upload** | Real screen recording is saved in `docs/demo/`. Upload to YouTube (unlisted) or Google Drive with link access. |
+| 3 | Demo video, maximum 3 minutes | **Recorded, pending upload** | `docs/demo/tracelens-demo.webm` (1:48, 1280×800, silent). Upload to YouTube (unlisted) or Google Drive with link access and add the link to the submission. |
 | 4 | Official PPTX + PDF | **Generated, template pending** | `docs/deck/TraceLens-RackItUp2026.pptx` and `.pdf` contain the seven required slides. The official `rackitup-2026-ppt-template.pptx` was not present, so the deck uses a custom design. Replace it with the official template before upload if the template is available. |
 
 ## Product verification

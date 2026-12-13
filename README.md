@@ -258,6 +258,17 @@ sample_data/        reproducible demo telemetry
 
 ---
 
+## Submission materials
+
+- **Presentation:** [TraceLens-RackItUp2026.pptx](docs/deck/TraceLens-RackItUp2026.pptx) · [PDF version](docs/deck/TraceLens-RackItUp2026.pdf) (seven slides; the official template was not provided)
+- **Demo video:** [docs/demo/tracelens-demo.webm](docs/demo/tracelens-demo.webm) (1:48, silent); upload link pending
+- **Screenshots:** [docs/screenshots/](docs/screenshots/)
+- **Demo script:** [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
+- **Submission checklist:** [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)
+- **Public URLs:** not available at commit time; see the checklist for what remains.
+
+---
+
 ## Team and challenge
 
 - **Product:** TraceLens
