@@ -1,0 +1,90 @@
+# TraceLens submission checklist
+
+Updated: 13 December 2026
+
+## Mandatory Unstop deliverables
+
+| # | Deliverable | Status | Notes |
+| --- | --- | --- | --- |
+| 1 | Public live application URL | **Not ready** | App verified locally. Dockerfile, Render blueprint and smoke test are ready. A container host with a persistent disk or Postgres is required. |
+| 2 | Public GitHub repository | **Not ready** | Repository is not initialised or pushed. No GitHub credentials were available in this session. |
+| 3 | Demo video, maximum 3 minutes | **Pending upload** | Real screen recording is saved in `docs/demo/`. Upload to YouTube (unlisted) or Google Drive with link access. |
+| 4 | Official PPTX + PDF | **Generated, template pending** | `docs/deck/TraceLens-RackItUp2026.pptx` and `.pdf` contain the seven required slides. The official `rackitup-2026-ppt-template.pptx` was not present, so the deck uses a custom design. Replace it with the official template before upload if the template is available. |
+
+## Product verification
+
+- [x] Landing page with problem, product, workflow, architecture, demo and stack
+- [x] Overview metrics from persisted data
+- [x] CSV upload, schema detection, quality checks and preview
+- [x] Reproducible demo dataset
+- [x] Isolation Forest detection with configurable threshold, contamination, trees and seed
+- [x] Robust statistical baseline and comparison
+- [x] Feature-level evidence on every finding
+- [x] Finding detail with source record, related findings and timeline
+- [x] Investigation creation, notes, status and resolution
+- [x] Escalation queue with audit history
+- [x] PDF reports and CSV exports
+- [x] Experiments with precision, recall, F1, FPR, confusion matrix and comparison
+- [x] Settings with limits, models, limitations and audit
+- [x] Health endpoint
+- [x] 39 backend tests pass
+- [x] 17/17 API smoke checks pass
+- [x] Frontend production build passes
+- [x] No browser console errors in the exercised flows
+
+## Repository hygiene
+
+- [x] `.gitignore` excludes databases, `.env`, `node_modules` and build output
+- [x] `.env.example` contains placeholders only
+- [x] No credentials in source
+- [x] README with setup, API, testing and deployment
+- [x] Architecture document and diagram
+- [x] Testing report
+- [x] Security notes
+- [x] License
+- [x] CI workflow
+- [x] Dockerfile and Render blueprint
+- [x] Sample dataset
+- [ ] Git repository initialised and committed
+- [ ] Public repository created and pushed
+
+## Deployment verification (after hosting)
+
+- [ ] Public HTTPS URL opens
+- [ ] `/api/health` returns `ok`
+- [ ] Demo dataset loads
+- [ ] Detection run completes
+- [ ] Finding evidence is visible
+- [ ] Investigation and note persist
+- [ ] Escalation resolves
+- [ ] PDF downloads
+- [ ] Data survives a service restart
+- [ ] `python scripts/smoke_test.py https://PUBLIC-URL` passes
+- [ ] CORS origin matches the public URL
+
+## Presentation
+
+- [x] Seven main slides filled
+- [x] Real screenshots included
+- [x] Export PPTX and PDF
+- [x] Inspect the exported PDF visually
+- [x] Keep the deck at 10 slides or fewer
+- [ ] Use the official Rack It Up template (file not provided)
+- [ ] Add the public URLs to slide 4
+- [ ] Remove any template instruction slide (no template used)
+
+## Final link check
+
+- [ ] Live URL opens in a fresh incognito window
+- [ ] GitHub repository is public
+- [ ] Demo video is viewable with the link
+- [ ] PPTX and PDF open
+- [ ] All Unstop fields are complete
+
+## Exact next actions for the participant
+
+1. Provide a container host (Render/Railway/Fly) with a persistent disk or Postgres, or connect a Supabase/Neon database.
+2. Create the public GitHub repository and push this folder.
+3. Upload the demo video and set link access.
+4. If available, provide `rackitup-2026-ppt-template.pptx`; otherwise review the generated deck and replace it.
+5. Run the public smoke test and the restart persistence check.

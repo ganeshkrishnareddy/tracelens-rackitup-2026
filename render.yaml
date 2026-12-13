@@ -1,0 +1,24 @@
+# Render blueprint. Attach a persistent disk or set a Postgres URL before use.
+# Render free web services have an ephemeral disk, so SQLite alone is not durable there.
+services:
+  - type: web
+    name: tracelens
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: TRACELENS_ENV
+        value: production
+      - key: TRACELENS_DATABASE_URL
+        sync: false
+      - key: TRACELENS_CORS_ORIGINS
+        sync: false
+      - key: TRACELENS_MAX_UPLOAD_MB
+        value: "8"
+      - key: TRACELENS_MAX_ROWS
+        value: "20000"
+    disk:
+      name: tracelens-data
+      mountPath: /data
+      sizeGB: 1

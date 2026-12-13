@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Database and local data
+*.db
+*.db-journal
+*.sqlite
+backend/tracelens.db
+backend/test_tracelens.db
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Project tooling and generated previews
+.freebuff/
+docs/deck/.pdf-image.png
+docs/deck/preview/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build and test artefacts
+.playwright/
+test-results/
+playwright-report/
+screenshots/*.tmp
