@@ -6,7 +6,7 @@ Updated: 13 December 2026
 
 | # | Deliverable | Status | Notes |
 | --- | --- | --- | --- |
-| 1 | Public live application URL | **Live on GitHub Pages** | GitHub Pages hosts the built front end. The API runs on Vercel. A Vercel deployment was not possible: this account hit a fair-use block, and the API needs a database. See the notes below. |
+| 1 | Public live application URL | **Front end live on GitHub Pages** | https://ganeshkrishnareddy.github.io/tracelens-rackitup-2026/ hosts the built React app. The FastAPI engine needs a separate API host; see the hosting notes below. |
 | 2 | Public GitHub repository | **Done** | https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026 (public, `main`, three commits). |
 | 3 | Demo video, maximum 3 minutes | **Recorded, pending upload** | `docs/demo/tracelens-demo.webm` (1:48, 1280×800, silent). Upload to YouTube (unlisted) or Google Drive with link access and add the link to the submission. |
 | 4 | Official PPTX + PDF | **Generated, template pending** | `docs/deck/TraceLens-RackItUp2026.pptx` and `.pdf` contain the seven required slides. The official `rackitup-2026-ppt-template.pptx` was not present, so the deck uses a custom design. Replace it with the official template before upload if the template is available. |
@@ -45,12 +45,12 @@ Updated: 13 December 2026
 - [x] CI workflow
 - [x] Dockerfile and Render blueprint
 - [x] Sample dataset
-- [ ] Git repository initialised and committed
-- [ ] Public repository created and pushed
+- [x] Git repository initialised and committed
+- [x] Public repository created and pushed
 
 ## Deployment verification (after hosting)
 
-- [ ] Public HTTPS URL opens
+- [x] Public HTTPS URL opens
 - [ ] `/api/health` returns `ok`
 - [ ] Demo dataset loads
 - [ ] Detection run completes
