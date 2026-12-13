@@ -28,6 +28,8 @@ jobs:
         working-directory: frontend
       - run: BASE_PATH=/tracelens-rackitup-2026/ npm run build
         working-directory: frontend
+        env:
+          VITE_API_BASE: ${{ vars.VITE_API_BASE }}
       - name: Assemble the Pages site
         run: |
           rm -rf public-site
