@@ -8,7 +8,7 @@ Updated: 13 December 2026
 | --- | --- | --- | --- |
 | 1 | Public live application URL | **Front end live on GitHub Pages** | https://ganeshkrishnareddy.github.io/tracelens-rackitup-2026/ hosts the built React app. The FastAPI engine needs a separate API host; see the hosting notes below. |
 | 2 | Public GitHub repository | **Done** | https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026 (public, `main`, three commits). |
-| 3 | Demo video, maximum 3 minutes | **Included in repository and website** | `docs/demo/TraceLens-Demo.mp4` (1:48, 1280×800). Embedded on the public landing page at `/demo/TraceLens-Demo.mp4`. |
+| 3 | Demo video, maximum 3 minutes | **Included in repository, website, and Google Drive** | `docs/demo/TraceLens-Demo.mp4` (1:48, 1280×800). Embedded on the public landing page at `/demo/TraceLens-Demo.mp4`. Google Drive link: https://drive.google.com/file/d/1AEC2Og5d0KnvHWz_0si4wF9KW1jXhRfu/view?usp=sharing |
 | 4 | Official PPTX + PDF | **Generated, template pending** | `docs/deck/TraceLens-RackItUp2026.pptx` and `.pdf` contain the seven required slides. The official `rackitup-2026-ppt-template.pptx` was not present, so the deck uses a custom design. Replace it with the official template before upload if the template is available. |
 
 ## Product verification
@@ -51,7 +51,7 @@ Updated: 13 December 2026
 ## Deployment verification (after hosting)
 
 - [x] Public HTTPS URL opens
-- [ ] `/api/health` returns `ok`
+- [x] `/api/health` returns `ok` (https://tracelens-rackitup-api.onrender.com/api/health)
 - [ ] Demo dataset loads
 - [ ] Detection run completes
 - [ ] Finding evidence is visible
@@ -60,7 +60,7 @@ Updated: 13 December 2026
 - [ ] PDF downloads
 - [ ] Data survives a service restart
 - [ ] `python scripts/smoke_test.py https://PUBLIC-URL` passes
-- [ ] CORS origin matches the public URL
+- [x] CORS origin matches the public URL
 
 ## Presentation
 
@@ -78,7 +78,7 @@ Updated: 13 December 2026
 
 - [ ] Live URL opens in a fresh incognito window
 - [x] GitHub repository is public
-- [ ] Demo video is viewable with the link
+- [x] Demo video is viewable with the link (embedded + Google Drive)
 - [ ] PPTX and PDF open
 - [ ] All Unstop fields are complete
 
@@ -88,6 +88,12 @@ GitHub Pages is enabled for this repository. The workflow
 `.github/workflows/pages.yml` builds the front end and deploys it. The site is:
 
 `https://ganeshkrishnareddy.github.io/tracelens-rackitup-2026/`
+
+The FastAPI backend is live at:
+
+`https://tracelens-rackitup-api.onrender.com`
+
+It uses a free Render Postgres database. `VITE_API_BASE` is set to the backend origin, so the Pages build calls the live API.
 
 What Pages can and cannot do:
 
@@ -132,6 +138,6 @@ Two blockers, both checked today:
 
 1. Provide a container host (Render/Railway/Fly) with a persistent disk or Postgres, or connect a Supabase/Neon database.
 2. ~~Create the public GitHub repository and push this folder.~~ Done: https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026
-3. Demo video is included in the repository and embedded on the public site.
+3. Demo video is included in the repository, embedded on the public site, and available on Google Drive: https://drive.google.com/file/d/1AEC2Og5d0KnvHWz_0si4wF9KW1jXhRfu/view?usp=sharing
 4. If available, provide `rackitup-2026-ppt-template.pptx`; otherwise review the generated deck and replace it.
 5. Run the public smoke test and the restart persistence check.

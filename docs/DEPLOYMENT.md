@@ -98,4 +98,4 @@ The workflow calls the hook and then checks `/api/health` for up to five minutes
 
 ## 8. Current status
 
-The frontend is live on GitHub Pages. The backend still needs a container host. The Dockerfile, Render blueprint, GitHub Actions deploy hook, and smoke test are ready. Create the Render service, add the deploy hook secret and API URL variable, then set `VITE_API_BASE` and rebuild Pages.
+The frontend is live on GitHub Pages and now uses the live backend at `https://tracelens-rackitup-api.onrender.com`. The backend runs on Render with a free Postgres database. `VITE_API_BASE` and `RENDER_API_URL` are set, and the Pages build includes the API origin.
