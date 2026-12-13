@@ -34,9 +34,9 @@ export async function api<T = unknown>(path: string, init: RequestInit = {}): Pr
     const detail =
       typeof payload === "object" && payload !== null && "detail" in payload
         ? String((payload as { detail: unknown }).detail)
-        : typeof payload === "string" && payload
+        : typeof payload === "string" && payload.trim() && !payload.trim().startsWith("<")
           ? payload
-          : `Request failed (${response.status}).`;
+          : "The TraceLens API is not available at this address. GitHub Pages serves only static files; deploy or run the FastAPI backend and set VITE_API_BASE.";
     throw new ApiError(response.status, detail);
   }
   return payload as T;
