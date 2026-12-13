@@ -1,45 +1,33 @@
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.venv/
-venv/
-*.egg-info/
+# Dependencies
+node_modules/
+frontend/node_modules/
 
-# Database and local data
-*.db
-*.db-journal
-*.sqlite
+# Build output (built by CI)
+frontend/dist/
+public-site/
+frontend/tsconfig.tsbuildinfo
+
+# Database and secrets
 backend/tracelens.db
 backend/test_tracelens.db
-
-# Node
-node_modules/
-frontend/dist/
-frontend/.vite/
-npm-debug.log*
-
-# Environment and secrets
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 
-# Vercel CLI
-.vercel/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
 
 # Project tooling and generated previews
 .freebuff/
 docs/deck/.pdf-image.png
 docs/deck/preview/
 
-# OS / editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Build and test artefacts
-.playwright/
-test-results/
-playwright-report/
-screenshots/*.tmp
+# Vercel CLI
+.vercel/
