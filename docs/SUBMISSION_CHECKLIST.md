@@ -6,7 +6,7 @@ Updated: 13 December 2026
 
 | # | Deliverable | Status | Notes |
 | --- | --- | --- | --- |
-| 1 | Public live application URL | **Planned on GitHub Pages (static) + Vercel (API)** | GitHub Pages hosts the built front end. The API runs on Vercel. A Vercel deployment was not possible: this account hit a fair-use block, and the API needs a database. See the notes below. |
+| 1 | Public live application URL | **Live on GitHub Pages** | GitHub Pages hosts the built front end. The API runs on Vercel. A Vercel deployment was not possible: this account hit a fair-use block, and the API needs a database. See the notes below. |
 | 2 | Public GitHub repository | **Done** | https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026 (public, `main`, three commits). |
 | 3 | Demo video, maximum 3 minutes | **Recorded, pending upload** | `docs/demo/tracelens-demo.webm` (1:48, 1280×800, silent). Upload to YouTube (unlisted) or Google Drive with link access and add the link to the submission. |
 | 4 | Official PPTX + PDF | **Generated, template pending** | `docs/deck/TraceLens-RackItUp2026.pptx` and `.pdf` contain the seven required slides. The official `rackitup-2026-ppt-template.pptx` was not present, so the deck uses a custom design. Replace it with the official template before upload if the template is available. |
@@ -82,7 +82,31 @@ Updated: 13 December 2026
 - [ ] PPTX and PDF open
 - [ ] All Unstop fields are complete
 
-## Hosting note (updated 13 December 2026)
+## Hosting status (updated 13 December 2026)
+
+GitHub Pages is enabled for this repository. The workflow
+`.github/workflows/pages.yml` builds the front end and deploys it. The site is:
+
+`https://ganeshkrishnareddy.github.io/tracelens-rackitup-2026/`
+
+What Pages can and cannot do:
+
+- Pages serves the built React app as static files. That part works.
+- Pages cannot run the FastAPI detection engine. It only serves files.
+- So the app needs an API host that keeps data. Vercel was blocked for this
+  account. Railway, Render or Fly also work.
+- Until an API host is ready, the front end will show a "cannot reach the
+  API" message and the demo will not run. The page itself loads.
+
+To connect the API later:
+
+1. Deploy the FastAPI app on a host that keeps data.
+2. Build the site with `VITE_API_BASE=https://API-ORIGIN` (the script
+   `scripts/build_pages.py` reads this value).
+3. Add `https://ganeshkrishnareddy.github.io` to `TRACELENS_CORS_ORIGINS`.
+4. Run `python scripts/smoke_test.py https://API-ORIGIN`.
+
+## Exact next actions for the participant
 
 You asked for GitHub Pages. GitHub Pages only serves static files. It cannot
 run the FastAPI detection engine. The built React app needs that API for

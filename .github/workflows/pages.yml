@@ -30,8 +30,39 @@ jobs:
         working-directory: frontend
       - name: Add a 404 page and copy the PDF
         run: |
-          cp -r frontend/dist/* public-site/
-          cp docs/deck/TraceLens-RackItUp2026.pdf public-site/ 2>/dev/null || true
+          rm -rf public-site
+          mkdir -p public-site
+          cp -r frontend/dist/. public-site/
+          if [ -f docs/deck/TraceLens-RackItUp2026.pdf ]; then
+            cp docs/deck/TraceLens-RackItUp2026.pdf public-site/
+          fi
+          cat > public-site/404.html <<'HTML404'
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 - TraceLens</title>
+  <link rel="icon" href="/tracelens-rackitup-2026/icon.svg" type="image/svg+xml">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+           background: #0b1220; color: #e6ebf2;
+           font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    .box { text-align: center; padding: 32px; }
+    h1 { margin: 0 0 8px; font-size: 3rem; }
+    p { margin: 0 0 20px; opacity: .8; }
+    a { color: #5eead4; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>404</h1>
+    <p>This page is not in the app.</p>
+    <a href="/tracelens-rackitup-2026/">Go to the TraceLens home page</a>
+  </div>
+</body>
+</html>
+HTML404
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
