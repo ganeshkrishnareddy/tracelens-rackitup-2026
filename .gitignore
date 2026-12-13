@@ -24,6 +24,9 @@ npm-debug.log*
 .env.local
 .env.*.local
 
+# Vercel CLI
+.vercel/
+
 # Project tooling and generated previews
 .freebuff/
 docs/deck/.pdf-image.png

@@ -47,6 +47,13 @@ class Settings:
     version: str = "1.0.0"
 
 
+def _default_database_url() -> str:
+    # Vercel functions have a read-only bundle and a writable /tmp only.
+    if os.environ.get("VERCEL"):
+        return "sqlite:////tmp/tracelens.db"
+    return f"sqlite:///{BASE_DIR / 'tracelens.db'}"
+
+
 def load_settings() -> Settings:
     origins_raw = _str(
         "TRACELENS_CORS_ORIGINS",
@@ -56,7 +63,7 @@ def load_settings() -> Settings:
     return Settings(
         environment=_str("TRACELENS_ENV", "development"),
         database_url=_normalise_database_url(
-            _str("TRACELENS_DATABASE_URL", f"sqlite:///{BASE_DIR / 'tracelens.db'}")
+            _str("TRACELENS_DATABASE_URL", _default_database_url())
         ),
         cors_origins=origins,
         max_upload_mb=_int("TRACELENS_MAX_UPLOAD_MB", 8),

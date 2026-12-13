@@ -266,7 +266,8 @@ sample_data/        reproducible demo telemetry
 - **Demo script:** [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
 - **Submission checklist:** [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)
 - **Public repository:** https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026
-- **Live URL and uploaded video:** pending; see the checklist for what remains.
+- **Live URL:** planned on GitHub Pages (built front end) plus a small API host that keeps the data. Pages is static only, so the FastAPI backend cannot run there.
+- **Uploaded video:** pending; see the checklist for what remains.
 
 ---
 
