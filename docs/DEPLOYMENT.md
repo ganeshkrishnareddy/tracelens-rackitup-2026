@@ -85,6 +85,17 @@ If you host the frontend separately, set `VITE_API_BASE` at build time to the AP
 - [ ] `python scripts/smoke_test.py https://PUBLIC-URL` passes
 - [ ] No `.env` or database file is committed
 
+## 4.1 GitHub Actions deploy hook
+
+`.github/workflows/backend-render.yml` triggers a Render deploy hook on pushes that change backend files, Dockerfile, or `render.yaml`. It also runs when started manually.
+
+Set these in GitHub:
+
+- Secret `RENDER_DEPLOY_HOOK_URL`: the deploy hook URL from the Render service.
+- Variable `RENDER_API_URL`: the public API origin, for example `https://tracelens.onrender.com`.
+
+The workflow calls the hook and then checks `/api/health` for up to five minutes. If the secret is missing, the workflow fails with a clear message.
+
 ## 8. Current status
 
-The application was built and verified locally at `http://127.0.0.1:8000`. A public deployment was **not** completed in this session because no container-host credentials or persistent database were available. The Dockerfile, Render blueprint and smoke test are ready for a one-step deployment once a host is connected.
+The frontend is live on GitHub Pages. The backend still needs a container host. The Dockerfile, Render blueprint, GitHub Actions deploy hook, and smoke test are ready. Create the Render service, add the deploy hook secret and API URL variable, then set `VITE_API_BASE` and rebuild Pages.

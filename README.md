@@ -267,7 +267,7 @@ sample_data/        reproducible demo telemetry
 - **Submission checklist:** [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)
 - **Public repository:** https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026
 - **Live front end:** https://ganeshkrishnareddy.github.io/tracelens-rackitup-2026/ (GitHub Pages, static build)
-- **Backend:** deploy the FastAPI service from `render.yaml` or `Dockerfile`; set `VITE_API_BASE` to that URL and rebuild Pages for full data features. Pages is static only, so the FastAPI backend cannot run there.
+- **Backend:** deploy the FastAPI service from `render.yaml`, `Dockerfile`, or the GitHub Actions deploy hook in `.github/workflows/backend-render.yml`; set `VITE_API_BASE` to that URL and rebuild Pages for full data features. Pages is static only, so the FastAPI backend cannot run there.
 - **Uploaded video:** pending; see the checklist for what remains.
 
 ---

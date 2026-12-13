@@ -1,0 +1,37 @@
+name: Deploy backend to Render
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - backend/**
+      - Dockerfile
+      - render.yaml
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render deploy hook
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$RENDER_DEPLOY_HOOK_URL" ]; then
+            echo "RENDER_DEPLOY_HOOK_URL is not set. Add it in GitHub repository secrets." >&2
+            exit 1
+          fi
+          curl -fsS -X POST "$RENDER_DEPLOY_HOOK_URL"
+
+      - name: Smoke test backend
+        if: ${{ vars.RENDER_API_URL != '' }}
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS "${{ vars.RENDER_API_URL }}/api/health" >/dev/null; then
+              echo "Backend health check passed"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Backend health check failed" >&2
+          exit 1
