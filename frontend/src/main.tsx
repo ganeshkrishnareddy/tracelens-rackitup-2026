@@ -6,9 +6,11 @@ import { AppProvider } from "./context/AppContext";
 import { ToastProvider } from "./components/Toast";
 import "./index.css";
 
+const basename = import.meta.env.BASE_URL.replace(/\/$/, "") || "/";
+
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <AppProvider>
         <ToastProvider>
           <App />
