@@ -202,7 +202,7 @@ def build() -> Path:
     card(c, 560, 160, 236, 95)
     text(c, "Submission links", 574, 232, 8, TEAL, True)
     text(c, "Live app: add public URL", 574, 213, 7.5, AMBER)
-    text(c, "GitHub: add repository URL", 574, 196, 7.5, AMBER)
+    text(c, "GitHub: /ganeshkrishnareddy/tracelens-rackitup-2026", 574, 196, 6.5, AMBER)
     text(c, "Video: add demo link", 574, 179, 7.5, AMBER)
     footer(c, 4)
 

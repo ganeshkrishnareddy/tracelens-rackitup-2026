@@ -7,7 +7,7 @@ Updated: 13 December 2026
 | # | Deliverable | Status | Notes |
 | --- | --- | --- | --- |
 | 1 | Public live application URL | **Not ready** | App verified locally. Dockerfile, Render blueprint and smoke test are ready. A container host with a persistent disk or Postgres is required. |
-| 2 | Public GitHub repository | **Not ready** | Repository is not initialised or pushed. No GitHub credentials were available in this session. |
+| 2 | Public GitHub repository | **Done** | https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026 (public, `main`, two commits). |
 | 3 | Demo video, maximum 3 minutes | **Recorded, pending upload** | `docs/demo/tracelens-demo.webm` (1:48, 1280×800, silent). Upload to YouTube (unlisted) or Google Drive with link access and add the link to the submission. |
 | 4 | Official PPTX + PDF | **Generated, template pending** | `docs/deck/TraceLens-RackItUp2026.pptx` and `.pdf` contain the seven required slides. The official `rackitup-2026-ppt-template.pptx` was not present, so the deck uses a custom design. Replace it with the official template before upload if the template is available. |
 
@@ -70,13 +70,14 @@ Updated: 13 December 2026
 - [x] Inspect the exported PDF visually
 - [x] Keep the deck at 10 slides or fewer
 - [ ] Use the official Rack It Up template (file not provided)
-- [ ] Add the public URLs to slide 4
+- [x] Add the GitHub URL to slide 4
+- [ ] Add the live URL and uploaded video link to slide 4
 - [ ] Remove any template instruction slide (no template used)
 
 ## Final link check
 
 - [ ] Live URL opens in a fresh incognito window
-- [ ] GitHub repository is public
+- [x] GitHub repository is public
 - [ ] Demo video is viewable with the link
 - [ ] PPTX and PDF open
 - [ ] All Unstop fields are complete
@@ -84,7 +85,7 @@ Updated: 13 December 2026
 ## Exact next actions for the participant
 
 1. Provide a container host (Render/Railway/Fly) with a persistent disk or Postgres, or connect a Supabase/Neon database.
-2. Create the public GitHub repository and push this folder.
+2. ~~Create the public GitHub repository and push this folder.~~ Done: https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026
 3. Upload the demo video and set link access.
 4. If available, provide `rackitup-2026-ppt-template.pptx`; otherwise review the generated deck and replace it.
 5. Run the public smoke test and the restart persistence check.

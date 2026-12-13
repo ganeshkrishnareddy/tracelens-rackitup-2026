@@ -265,7 +265,8 @@ sample_data/        reproducible demo telemetry
 - **Screenshots:** [docs/screenshots/](docs/screenshots/)
 - **Demo script:** [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
 - **Submission checklist:** [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)
-- **Public URLs:** not available at commit time; see the checklist for what remains.
+- **Public repository:** https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026
+- **Live URL and uploaded video:** pending; see the checklist for what remains.
 
 ---
 

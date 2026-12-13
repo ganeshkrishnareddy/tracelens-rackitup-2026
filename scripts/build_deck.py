@@ -253,7 +253,7 @@ def build_pptx() -> Path:
     rect(slide, 8.55, 5.3, 4.0, 1.45, WHITE, LINE)
     text(slide, "Submission links", 8.75, 5.42, 3.6, 0.25, 9, True, TEAL)
     text(slide, "Live app: add public URL", 8.75, 5.72, 3.6, 0.22, 8.5, False, AMBER)
-    text(slide, "GitHub: add repository URL", 8.75, 5.98, 3.6, 0.22, 8.5, False, AMBER)
+    text(slide, "GitHub: /ganeshkrishnareddy/tracelens-rackitup-2026", 8.75, 5.98, 3.7, 0.22, 7.5, False, AMBER)
     text(slide, "Video: add demo link", 8.75, 6.24, 3.6, 0.22, 8.5, False, AMBER)
     footer(slide, 4)
 
