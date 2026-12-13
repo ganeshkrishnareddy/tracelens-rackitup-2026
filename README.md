@@ -261,14 +261,14 @@ sample_data/        reproducible demo telemetry
 ## Submission materials
 
 - **Presentation:** [TraceLens-RackItUp2026.pptx](docs/deck/TraceLens-RackItUp2026.pptx) · [PDF version](docs/deck/TraceLens-RackItUp2026.pdf) (seven slides; the official template was not provided)
-- **Demo video:** [docs/demo/tracelens-demo.webm](docs/demo/tracelens-demo.webm) (1:48, silent); upload link pending
+- **Demo video:** [docs/demo/TraceLens-Demo.mp4](docs/demo/TraceLens-Demo.mp4) (1:48, 1280×800). The same file is embedded on the public landing page at `/demo/TraceLens-Demo.mp4`.
 - **Screenshots:** [docs/screenshots/](docs/screenshots/)
 - **Demo script:** [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
 - **Submission checklist:** [docs/SUBMISSION_CHECKLIST.md](docs/SUBMISSION_CHECKLIST.md)
 - **Public repository:** https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026
 - **Live front end:** https://ganeshkrishnareddy.github.io/tracelens-rackitup-2026/ (GitHub Pages, static build)
 - **Backend:** deploy the FastAPI service from `render.yaml`, `Dockerfile`, or the GitHub Actions deploy hook in `.github/workflows/backend-render.yml`; set `VITE_API_BASE` to that URL and rebuild Pages for full data features. Pages is static only, so the FastAPI backend cannot run there.
-- **Uploaded video:** pending; see the checklist for what remains.
+- **Uploaded video:** included in the repository and embedded on the public site.
 
 ---
 

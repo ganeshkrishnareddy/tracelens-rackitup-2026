@@ -8,7 +8,7 @@ Updated: 13 December 2026
 | --- | --- | --- | --- |
 | 1 | Public live application URL | **Front end live on GitHub Pages** | https://ganeshkrishnareddy.github.io/tracelens-rackitup-2026/ hosts the built React app. The FastAPI engine needs a separate API host; see the hosting notes below. |
 | 2 | Public GitHub repository | **Done** | https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026 (public, `main`, three commits). |
-| 3 | Demo video, maximum 3 minutes | **Recorded, pending upload** | `docs/demo/tracelens-demo.webm` (1:48, 1280×800, silent). Upload to YouTube (unlisted) or Google Drive with link access and add the link to the submission. |
+| 3 | Demo video, maximum 3 minutes | **Included in repository and website** | `docs/demo/TraceLens-Demo.mp4` (1:48, 1280×800). Embedded on the public landing page at `/demo/TraceLens-Demo.mp4`. |
 | 4 | Official PPTX + PDF | **Generated, template pending** | `docs/deck/TraceLens-RackItUp2026.pptx` and `.pdf` contain the seven required slides. The official `rackitup-2026-ppt-template.pptx` was not present, so the deck uses a custom design. Replace it with the official template before upload if the template is available. |
 
 ## Product verification
@@ -132,6 +132,6 @@ Two blockers, both checked today:
 
 1. Provide a container host (Render/Railway/Fly) with a persistent disk or Postgres, or connect a Supabase/Neon database.
 2. ~~Create the public GitHub repository and push this folder.~~ Done: https://github.com/ganeshkrishnareddy/tracelens-rackitup-2026
-3. Upload the demo video and set link access.
+3. Demo video is included in the repository and embedded on the public site.
 4. If available, provide `rackitup-2026-ppt-template.pptx`; otherwise review the generated deck and replace it.
 5. Run the public smoke test and the restart persistence check.

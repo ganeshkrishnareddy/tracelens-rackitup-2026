@@ -380,6 +380,22 @@ export default function Landing() {
                 </div>
               ))}
             </div>
+            <div className="mt-8 overflow-hidden rounded-2xl border border-white/10 bg-black/40 shadow-lift">
+              <video
+                className="block w-full"
+                controls
+                preload="metadata"
+                playsInline
+                poster={`${import.meta.env.BASE_URL}demo/poster.png`}
+                src={`${import.meta.env.BASE_URL}demo/TraceLens-Demo.mp4`}
+              >
+                Your browser does not support the video tag.
+              </video>
+              <p className="px-4 py-3 text-[11px] text-slate-400">
+                1:48 screen recording of the full flow: dataset, detection, finding, investigation,
+                escalation and report.
+              </p>
+            </div>
           </div>
         </section>
 
